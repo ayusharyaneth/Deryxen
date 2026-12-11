@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✦ Deryxen
+# Deryxen
 
 ### Shape your desktop. Your way.
 
