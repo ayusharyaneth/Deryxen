@@ -1,10 +1,10 @@
 <div align="center">
 
-# Deryxen
+# ✦ Deryxen
 
 ### Shape your desktop. Your way.
 
-A customizable Windows desktop experience bringing your apps, information, and everyday controls into one personal workspace.
+A customizable Windows desktop experience designed to bring your applications, useful information, and everyday controls into one cohesive workspace.
 
 <p>
   <img src="https://img.shields.io/badge/Language-Rust-CE422B?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
@@ -13,82 +13,91 @@ A customizable Windows desktop experience bringing your apps, information, and e
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square" alt="MIT License"/></a>
 </p>
 
-[Overview](#overview) · [Planned experience](#planned-experience) · [Development status](#development-status) · [Documentation](#documentation)
+[✨ Overview](#-overview) · [🧩 Experience](#-planned-experience) · [🚧 Status](#-development-status) · [📚 Documentation](#-documentation)
 
 </div>
 
 ---
 
 > [!IMPORTANT]
-> **Deryxen is in early development.** There is currently no public application build or installer. The capabilities described below represent the product direction and should not be considered implemented features.
+> **Deryxen is in early development.** There is no public application build or installer yet. The capabilities described in this README communicate the product direction; they are planned concepts, not features currently available.
 
-## Overview
+## ✨ Overview
 
-Deryxen is a Windows desktop customization project built around a simple idea: your desktop should adapt to the way you work.
+Deryxen is a Windows desktop customization project built around a simple idea: your desktop should adapt to you.
 
-The goal is to bring application access, useful at-a-glance information, system insights, and visual personalization into one cohesive experience—without making the desktop feel cluttered.
+The vision is to bring application access, glanceable information, system insights, and visual personalization together in a single, consistent experience. The aim is a workspace that feels personal, stays useful, and avoids unnecessary clutter.
 
-The project is intended to use **Rust** and target **Windows**.
+Deryxen is intended to be developed with **Rust** for **Windows**.
 
-## Planned experience
+## 🧩 Planned Experience
 
-The product is currently being shaped around these areas:
+The product direction currently focuses on five connected areas:
 
-| Area | Direction |
+| Area | What it aims to provide |
 |---|---|
-| **Application dock** | Quick, customizable access to frequently used applications. |
-| **Desktop widgets** | Compact surfaces for useful information and everyday controls. |
-| **System insights** | Clear visibility into system activity and resource usage. |
-| **Personalization** | Themes and appearance settings to make the workspace your own. |
-| **Shortcuts and controls** | Convenient ways to access common actions and workflows. |
+| 🚀 **Application Dock** | A customizable place for quick access to frequently used applications. |
+| 🧱 **Desktop Widgets** | Compact, interactive surfaces for useful information and everyday controls. |
+| 📊 **System Insights** | An at-a-glance view of system activity and resource usage. |
+| 🎨 **Personalization** | Appearance and theme options to shape the desktop around your preferences. |
+| ⌨️ **Shortcuts & Controls** | Convenient access to common actions and workflows. |
 
-These areas are a statement of direction, not a feature list for an available release. Details may change as design and development progress.
+*These are planned capabilities. Their scope and implementation may evolve during development.*
 
-## Design principles
+## 🎯 Design Principles
 
-- **Personal:** adapt the workspace to individual preferences.
-- **Focused:** make common actions and useful information easy to reach.
-- **Cohesive:** make each part feel like it belongs to one desktop experience.
+- **Personal by design** — make the workspace adaptable to individual preferences.
+- **Useful at a glance** — keep relevant information and common actions easy to reach.
+- **Consistent experience** — bring the different parts of the desktop together with a coherent design.
+- **Focused by default** — prioritize clarity and avoid unnecessary visual clutter.
 
-## Development status
+## 🚧 Development Status
 
-| Item | Status |
+| Project area | Current status |
 |---|---|
-| Product direction | Initial concept defined |
-| Primary language | Rust |
-| Target platform | Windows |
-| Application implementation | Not yet publicly available |
-| Public builds and releases | Not available |
+| 🧭 Product direction | Initial concept defined |
+| 🦀 Primary language | Rust |
+| 🪟 Target platform | Windows |
+| ⚙️ Application implementation | Not yet publicly available |
+| 📦 Public builds and releases | Not available |
 
-The UI framework, supported Windows versions, technical requirements, and build process have not yet been finalized. Installation and usage instructions will be added when a verifiable application build is available.
+The UI framework, supported Windows versions, technical requirements, and build process have not been finalized. Installation and usage instructions will be published once a verifiable application build is available.
 
-## Technology direction
+## 🛠️ Technology Direction
 
-| Layer | Current direction |
+| Layer | Direction |
 |---|---|
-| Language | Rust |
-| Platform | Windows |
-| UI framework | To be determined |
-| Build and release | To be determined |
+| 🦀 Language | Rust |
+| 🪟 Platform | Windows |
+| 🎨 UI framework | To be determined |
+| 📦 Build & release | To be determined |
 
-## Documentation
+## 📚 Documentation
 
-- [Changelog](CHANGELOG.md) — project updates.
-- [Contributing](CONTRIBUTING.md) — guidelines for contributing.
-- [Security](SECURITY.md) — vulnerability reporting.
-- [MIT License](LICENSE) — licensing terms.
+| Resource | Description |
+|---|---|
+| 📝 [Changelog](CHANGELOG.md) | Track notable project updates. |
+| 🤝 [Contributing](CONTRIBUTING.md) | Read the contribution guidelines. |
+| 🔐 [Security](SECURITY.md) | Learn how to report a potential vulnerability. |
+| ⚖️ [MIT License](LICENSE) | Review the project's license. |
 
-## Contributing
+## 🤝 Contributing
 
-Deryxen is at an early stage, and its development conventions are still being established. Before proposing a change, read the [contribution guidelines](CONTRIBUTING.md) and check the current project status.
+Deryxen is at an early stage, and its development conventions are still being established.
 
-Keep proposals focused, explain the problem they address, and distinguish ideas from functionality that already exists.
+Before proposing a change:
 
-## Security
+1. Read the [contribution guidelines](CONTRIBUTING.md).
+2. Review the current project direction and status.
+3. For substantial proposals, explain the problem and intended benefit before implementation.
 
-Please do not disclose suspected vulnerabilities in public issues. Follow the private reporting guidance in [SECURITY.md](SECURITY.md).
+Keep contributions focused and ensure documentation describes actual project behaviour—not planned functionality as if it already exists.
 
-## License
+## 🔐 Security
 
-Deryxen is released under the [MIT License](LICENSE).
+Please do not disclose suspected vulnerabilities in public issues or discussions. Follow the private reporting instructions in [SECURITY.md](SECURITY.md).
+
+## ⚖️ License
+
+Deryxen is distributed under the [MIT License](LICENSE).
 
