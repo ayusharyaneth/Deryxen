@@ -102,11 +102,3 @@ If you identify a potential security issue, follow the private reporting guidanc
 
 Deryxen is distributed under the [MIT License](LICENSE).
 
----
-
-<div align="center">
-
-**Deryxen**  
-*Shape your desktop. Your way.*
-
-</div>
