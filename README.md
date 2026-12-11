@@ -1,97 +1,125 @@
 <div align="center">
 
-# Deryxen
+# ✦ Deryxen
 
 ### A more personal Windows desktop.
 
-**A desktop customization project built around a simple idea: make the Windows workspace more useful, adaptable, and yours.**
+**A customizable desktop experience designed to bring your apps, information, and everyday controls together.**
 
 <p>
-  <a href="https://github.com/ayusharyaneth/Deryxen/stargazers"><img src="https://img.shields.io/github/stars/ayusharyaneth/Deryxen?style=flat-square&logo=github&label=Stars" alt="GitHub stars"></a>
-  <a href="https://github.com/ayusharyaneth/Deryxen/network/members"><img src="https://img.shields.io/github/forks/ayusharyaneth/Deryxen?style=flat-square&logo=github&label=Forks" alt="GitHub forks"></a>
-  <img src="https://img.shields.io/badge/Language-Rust-orange?style=flat-square&logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/Platform-Windows-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT License"></a>
+  <img src="https://img.shields.io/badge/BUILT_WITH-Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white" alt="Built with Rust"/>
+  <img src="https://img.shields.io/badge/PLATFORM-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows"/>
+  <img src="https://img.shields.io/badge/STATUS-Early%20Development-orange?style=for-the-badge" alt="Early development"/>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-2ea44f?style=for-the-badge" alt="MIT License"/></a>
 </p>
 
-[Overview](#overview) · [Vision](#product-vision) · [Status](#development-status) · [Technology](#technology) · [Contributing](#contributing)
+<p>
+  <a href="#introduction">Introduction</a> &nbsp;·&nbsp;
+  <a href="#core-experience">Core Experience</a> &nbsp;·&nbsp;
+  <a href="#product-design">Product Design</a> &nbsp;·&nbsp;
+  <a href="#development-status">Status</a> &nbsp;·&nbsp;
+  <a href="#contributing">Contributing</a>
+</p>
 
 </div>
 
 ---
 
-> [!NOTE]
-> **Early development:** Deryxen is not yet available for installation. This README describes the project's direction, not a list of completed features. Release details will be published when working builds are available.
+> [!IMPORTANT]
+> Deryxen is in early development. There is no public application build or installer yet. This page describes the product vision; the capabilities below are planned and are not presented as implemented features.
 
-## Overview
+## Introduction
 
-Deryxen is a Windows desktop customization project exploring a more cohesive way to access applications, view useful information, and personalize the desktop.
+Deryxen is a Windows desktop customization project with a focus on making the desktop feel more personal and functional.
 
-Rather than treating the desktop as a static background, Deryxen aims to make it a configurable workspace — bringing everyday interactions into one consistent experience.
+The idea is to move beyond a static workspace by bringing together application access, glanceable information, system insights, and visual customization in a unified desktop experience.
 
-## Product vision
+The project is intended to be built with **Rust** and designed for **Windows**.
 
-The project is currently exploring the following areas:
+## Core Experience
 
-| Focus | What Deryxen aims to provide |
+Deryxen's planned experience is centered on five connected areas.
+
+| Component | Purpose |
 |---|---|
-| **Application dock** | A customizable dock for convenient application launching and access. |
-| **Desktop widgets** | At-a-glance information and interactive desktop elements. |
-| **System monitoring** | A clear view of system activity and resource usage. |
-| **Personalization** | Appearance options and themes to shape the desktop experience. |
-| **Workspace controls** | Shortcuts and configurable interactions for common tasks. |
+| **Application Dock** | A customizable dock for quick access to frequently used applications. |
+| **Desktop Widgets** | Compact, interactive elements for information and everyday controls. |
+| **System Monitoring** | A visual overview of system activity and resource usage. |
+| **Themes & Appearance** | Personalization options to shape the look and feel of the desktop. |
+| **Shortcuts & Controls** | Convenient actions and configurable interactions for common tasks. |
 
-These are areas of planned development. Their scope and implementation may evolve as the project takes shape.
+## Product Design
 
-## Development status
+The product direction is guided by three principles:
 
-| Area | Status |
+- **Useful at a glance** — frequently needed information and actions should be easy to reach.
+- **Personal by design** — the workspace should be adaptable rather than forcing one fixed layout.
+- **One cohesive experience** — dock, widgets, monitoring, and appearance should feel like parts of the same product.
+
+### Conceptual Workspace
+
+The diagram below illustrates the intended product areas, not a finalized application architecture.
+
+```mermaid
+flowchart TB
+    D["Deryxen Desktop"]
+    D --> A["Application Dock"]
+    D --> W["Desktop Widgets"]
+    D --> S["System Insights"]
+    D --> P["Personalization"]
+    D --> C["Shortcuts & Controls"]
+```
+
+## Development Status
+
+| Area | Current status |
 |---|---|
-| Project direction | Defined at a high level |
+| Product direction | Initial concept defined |
 | Primary language | Rust |
 | Target platform | Windows |
 | Application implementation | Not yet publicly available |
-| Public builds / installer | Not available |
+| Screenshots and demonstrations | Not available yet |
+| Public release | Not available yet |
 
-There are currently no verified installation steps, minimum system requirements, or release artifacts. These details will be documented after the relevant implementation decisions are made.
+No installation instructions are provided because a verified build and setup process do not exist yet. Framework selection, supported Windows versions, and technical requirements will be documented once they are established.
 
 ## Technology
 
-Deryxen is intended to use:
-
-- **Rust** as its primary programming language.
-- **Windows** as its target platform.
-
-The UI framework, supporting libraries, and minimum supported Windows version have not yet been finalized.
-
-## Repository contents
-
-| File | Purpose |
+| Layer | Direction |
 |---|---|
-| [CHANGELOG.md](CHANGELOG.md) | Project change history |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | Guidelines for contributing |
-| [SECURITY.md](SECURITY.md) | Security issue reporting guidance |
-| [LICENSE](LICENSE) | MIT License |
+| Language | Rust |
+| Operating system | Windows |
+| UI framework | To be determined |
+| Build and release process | To be determined |
+
+## Project Updates
+
+Project documentation will evolve as implementation begins:
+
+- [Changelog](CHANGELOG.md) — notable project changes.
+- [Contributing](CONTRIBUTING.md) — contribution guidelines.
+- [Security](SECURITY.md) — responsible vulnerability reporting.
+- [License](LICENSE) — MIT License.
 
 ## Contributing
 
-Interested in contributing? Start with the [contribution guidelines](CONTRIBUTING.md).
+Deryxen is at an early stage. If you want to contribute, read the [contribution guidelines](CONTRIBUTING.md) before opening a pull request.
 
-As the implementation is not yet publicly available, please open focused discussions or proposals before investing effort in changes that depend on unfinalized design or technical decisions.
+Ideas and proposals should be focused on the project's current scope. Please avoid treating planned capabilities as existing interfaces or APIs.
 
 ## Security
 
-Please report potential vulnerabilities responsibly. Review [SECURITY.md](SECURITY.md) for the appropriate reporting process. Avoid posting sensitive vulnerability details in public issues.
+If you identify a potential security issue, follow the private reporting guidance in [SECURITY.md](SECURITY.md). Do not publish sensitive vulnerability details in public issues.
 
 ## License
 
-Deryxen is open source under the [MIT License](LICENSE).
+Deryxen is distributed under the [MIT License](LICENSE).
 
 ---
 
 <div align="center">
 
 **Deryxen**  
-*Make the desktop your own.*
+*Make your desktop work your way.*
 
 </div>
