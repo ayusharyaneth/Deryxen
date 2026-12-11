@@ -2,7 +2,7 @@
 
 # ✦ Deryxen
 
-### 🖥️ A more personal Windows desktop.
+### Shape your desktop. Your way.
 
 **A customizable desktop experience designed to bring your apps, information, and everyday controls together.**
 
