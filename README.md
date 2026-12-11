@@ -2,67 +2,96 @@
 
 # Deryxen
 
-**A more personal Windows desktop.**
+### A more personal Windows desktop.
 
-A desktop customization project exploring a cleaner, more flexible way to interact with Windows.
+**A desktop customization project built around a simple idea: make the Windows workspace more useful, adaptable, and yours.**
 
-<br />
+<p>
+  <a href="https://github.com/ayusharyaneth/Deryxen/stargazers"><img src="https://img.shields.io/github/stars/ayusharyaneth/Deryxen?style=flat-square&logo=github&label=Stars" alt="GitHub stars"></a>
+  <a href="https://github.com/ayusharyaneth/Deryxen/network/members"><img src="https://img.shields.io/github/forks/ayusharyaneth/Deryxen?style=flat-square&logo=github&label=Forks" alt="GitHub forks"></a>
+  <img src="https://img.shields.io/badge/Language-Rust-orange?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/Platform-Windows-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT License"></a>
+</p>
 
-[![Rust](https://img.shields.io/badge/Rust-primary%20language-CE422B?logo=rust&logoColor=white)](https://www.rust-lang.org/)
-[![Windows](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows&logoColor=white)](https://www.microsoft.com/windows)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[Overview](#overview) · [Vision](#product-vision) · [Status](#development-status) · [Technology](#technology) · [Contributing](#contributing)
 
 </div>
 
 ---
 
-## About
+> [!NOTE]
+> **Early development:** Deryxen is not yet available for installation. This README describes the project's direction, not a list of completed features. Release details will be published when working builds are available.
 
-Deryxen is an early-stage project focused on rethinking the everyday Windows desktop. Its direction is to bring frequently used tools, useful information, and personal controls into one consistent workspace.
+## Overview
 
-The project is intended to be built with **Rust** for **Windows**.
+Deryxen is a Windows desktop customization project exploring a more cohesive way to access applications, view useful information, and personalize the desktop.
 
-## Planned direction
+Rather than treating the desktop as a static background, Deryxen aims to make it a configurable workspace — bringing everyday interactions into one consistent experience.
 
-Deryxen is being shaped around a small set of core ideas:
+## Product vision
 
-- **Application dock** — quick access to apps through a customizable dock.
-- **Desktop widgets** — useful information and controls at a glance.
-- **System monitoring** — a clearer view of system activity and resource usage.
-- **Personalization** — themes and appearance settings to make the desktop your own.
-- **Workspace controls** — shortcuts and configurable interactions that reduce friction.
+The project is currently exploring the following areas:
 
-These are planned areas, not a description of released functionality. Scope and implementation may change as the project develops.
+| Focus | What Deryxen aims to provide |
+|---|---|
+| **Application dock** | A customizable dock for convenient application launching and access. |
+| **Desktop widgets** | At-a-glance information and interactive desktop elements. |
+| **System monitoring** | A clear view of system activity and resource usage. |
+| **Personalization** | Appearance options and themes to shape the desktop experience. |
+| **Workspace controls** | Shortcuts and configurable interactions for common tasks. |
+
+These are areas of planned development. Their scope and implementation may evolve as the project takes shape.
 
 ## Development status
 
-**Stage:** Early development
+| Area | Status |
+|---|---|
+| Project direction | Defined at a high level |
+| Primary language | Rust |
+| Target platform | Windows |
+| Application implementation | Not yet publicly available |
+| Public builds / installer | Not available |
 
-There is currently no public release or installer. The repository is being prepared ahead of implementation; installation instructions, supported Windows versions, technical dependencies, and screenshots will be added when they can be verified.
+There are currently no verified installation steps, minimum system requirements, or release artifacts. These details will be documented after the relevant implementation decisions are made.
 
 ## Technology
 
-| Item | Direction |
+Deryxen is intended to use:
+
+- **Rust** as its primary programming language.
+- **Windows** as its target platform.
+
+The UI framework, supporting libraries, and minimum supported Windows version have not yet been finalized.
+
+## Repository contents
+
+| File | Purpose |
 |---|---|
-| Language | Rust |
-| Platform | Windows |
+| [CHANGELOG.md](CHANGELOG.md) | Project change history |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Guidelines for contributing |
+| [SECURITY.md](SECURITY.md) | Security issue reporting guidance |
+| [LICENSE](LICENSE) | MIT License |
 
-Specific frameworks and minimum system requirements have not yet been selected.
+## Contributing
 
-## Project documentation
+Interested in contributing? Start with the [contribution guidelines](CONTRIBUTING.md).
 
-- [Changelog](CHANGELOG.md)
-- [Contributing](CONTRIBUTING.md)
-- [Security policy](SECURITY.md)
+As the implementation is not yet publicly available, please open focused discussions or proposals before investing effort in changes that depend on unfinalized design or technical decisions.
+
+## Security
+
+Please report potential vulnerabilities responsibly. Review [SECURITY.md](SECURITY.md) for the appropriate reporting process. Avoid posting sensitive vulnerability details in public issues.
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+Deryxen is open source under the [MIT License](LICENSE).
 
 ---
 
 <div align="center">
 
-*Deryxen — a desktop that feels like yours.*
+**Deryxen**  
+*Make the desktop your own.*
 
 </div>
