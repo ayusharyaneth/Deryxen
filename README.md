@@ -107,6 +107,6 @@ Deryxen is distributed under the [MIT License](LICENSE).
 <div align="center">
 
 **Deryxen**  
-*Make your desktop work your way.* ✦
+*Shape your desktop. Your way.* ✦
 
 </div>
