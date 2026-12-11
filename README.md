@@ -1,69 +1,95 @@
 <div align="center">
 
-# Deryxen
+# ✦ Deryxen
 
 ### A more personal Windows desktop.
 
-A modern Windows desktop customization platform, built with Rust.
+A Rust-powered desktop customization project focused on making Windows more useful, expressive, and adaptable.
 
-[Overview](#overview) · [Features](#planned-features) · [Roadmap](docs/ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
+  <img src="https://img.shields.io/badge/Platform-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows"/>
+  <img src="https://img.shields.io/badge/Status-Early%20Development-orange?style=for-the-badge" alt="Early development"/>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-00b894?style=for-the-badge" alt="MIT License"/></a>
+</p>
+
+<p align="center">
+  <a href="#overview">Overview</a> •
+  <a href="#product-direction">Product Direction</a> •
+  <a href="#project-status">Status</a> •
+  <a href="#technology">Technology</a> •
+  <a href="#contributing">Contributing</a>
+</p>
 
 </div>
 
 ---
 
-> **Project status: Early development.** Deryxen is at the repository and planning stage. The application is not yet available for installation. Features described below represent the product direction and are not claims of implemented functionality.
+> [!IMPORTANT]
+> **Deryxen is in early development.** The project is not currently available as an installable application. The capabilities described below represent the intended product direction; they should not be interpreted as implemented or released features.
 
 ## Overview
 
-Deryxen is an ambitious Windows desktop customization platform focused on making the desktop more useful, expressive, and adaptable. The project aims to bring application launching, glanceable information, system insights, and personal visual customization into one cohesive experience.
+Deryxen is a Windows desktop customization project built around one idea: your desktop should work the way you want it to.
 
-The project is being developed with **Rust** and is intended for **Windows**.
+The goal is to bring application access, useful at-a-glance information, system insights, and visual personalization into a cohesive desktop experience — while keeping the interface clean and adaptable.
 
-## Planned features
+## Product Direction
 
-The following capabilities are part of the current product vision and remain subject to design and implementation:
+The following areas describe what Deryxen aims to explore as development progresses.
 
-- **Animated application dock** — a customizable dock for launching and organizing applications.
-- **Interactive widgets** — useful information and controls directly on the desktop.
-- **System monitoring** — at-a-glance visibility into system activity and resource usage.
-- **Themes and appearance** — personalization options for the desktop experience.
-- **Shortcuts** — convenient access to applications and common actions.
-- **Customizable workspace** — a desktop experience that can be adapted to individual preferences.
+| Area | Direction |
+|---|---|
+| **Application dock** | An animated, customizable space for launching and organizing applications. |
+| **Desktop widgets** | Interactive widgets that surface useful information and controls. |
+| **System insights** | At-a-glance visibility into system activity and resource usage. |
+| **Personalization** | Themes and appearance controls for a more individual desktop. |
+| **Shortcuts** | Convenient access to applications and common actions. |
+| **Workspace** | A flexible desktop experience that can adapt to different preferences. |
 
-## Project status
+These ideas may evolve as design and implementation decisions are made.
 
-Deryxen is in its early planning and setup phase. There are no public application builds or installation instructions yet.
+## Project Status
 
-Development updates and completed functionality will be documented as the project progresses.
+<sub>Current stage: Initial project setup and planning</sub>
 
-## Roadmap
+Deryxen does not yet have a public application build, installer, or verified setup workflow. Technical choices beyond the primary language and target platform are still being evaluated.
 
-See [docs/ROADMAP.md](docs/ROADMAP.md) for the current high-level direction. Roadmap items are plans, not delivery guarantees.
-
-## Technology
-
-- **Primary language:** Rust
-- **Target platform:** Windows
-
-Specific frameworks, libraries, minimum Windows versions, and build requirements will be documented once the implementation decisions are finalized.
+As working functionality becomes available, this README will be updated with verified screenshots, requirements, installation steps, and usage documentation.
 
 ## Screenshots
 
-Screenshots and demonstrations will be added when the application has a working user interface.
+Visual previews will be added once the application has a working interface. No mockups are presented as released functionality.
+
+## Technology
+
+| Component | Current direction |
+||---|
+| Primary language | Rust |
+| Target platform | Windows |
+
+Frameworks, libraries, minimum supported Windows version, and build requirements have not yet been finalized.
 
 ## Contributing
 
-Contribution guidance will evolve alongside the codebase. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. For early product discussion and proposals, use GitHub Discussions when available.
+Deryxen is still taking shape. Before proposing changes, review the [contribution guidelines](CONTRIBUTING.md).
+
+Please keep proposals focused and avoid assuming that planned features are already implemented.
 
 ## Security
 
-Please do not report security vulnerabilities in public issues. Follow the private reporting guidance in [SECURITY.md](SECURITY.md).
-
-## Support
-
-For project questions and help, see [SUPPORT.md](SUPPORT.md).
+Do not publish sensitive vulnerability details in public issues. Review the instructions in [SECURITY.md](SECURITY.md) for reporting security concerns.
 
 ## License
 
-Deryxen is distributed under the [MIT License](LICENSE).
+Deryxen is released under the [MIT License](LICENSE).
+
+---
+
+<div align="center">
+
+**Deryxen** · Built with Rust for Windows
+
+<sub>Making the desktop feel more personal.</sub>
+
+</div>
