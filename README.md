@@ -56,19 +56,6 @@ The product direction is guided by three principles:
 - **Personal by design** — the workspace should be adaptable rather than forcing one fixed layout.
 - **One cohesive experience** — dock, widgets, monitoring, and appearance should feel like parts of the same product.
 
-### 🗂️ Conceptual Workspace
-
-The diagram below illustrates the intended product areas, not a finalized application architecture.
-
-```mermaid
-flowchart TB
-    D["🖥️ Deryxen Desktop"]
-    D --> A["🚀 Application Dock"]
-    D --> W["🧩 Desktop Widgets"]
-    D --> S["📊 System Insights"]
-    D --> P["🎨 Personalization"]
-    D --> C["⌨️ Shortcuts & Controls"]
-```
 
 ## 🚧 Development Status
 
