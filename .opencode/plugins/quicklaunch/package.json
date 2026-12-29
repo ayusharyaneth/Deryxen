@@ -1,0 +1,15 @@
+{
+  "name": "opencode-quicklaunch",
+  "version": "0.1.0",
+  "description": "Start a local preview host and git autosync (pull --rebase, auto-commit, push) from OpenCode commands and tools.",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts"
+  ],
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  }
+}

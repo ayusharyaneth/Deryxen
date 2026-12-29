@@ -1,0 +1,18 @@
+[workspace]
+resolver = "2"
+members = ["crates/deryxen"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.75"
+license = "MIT"
+repository = "https://github.com/ayusharyaneth/Deryxen"
+description = "Deryxen — a native Windows 11 dock, memory optimizer and battery monitor written in Rust"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
